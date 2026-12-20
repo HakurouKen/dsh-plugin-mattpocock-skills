@@ -3,10 +3,10 @@
   "upstream": {
     "repository": "https://github.com/mattpocock/skills.git",
     "requestedRef": null,
-    "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
-    "commitDate": "2026-12-18T14:01:09Z",
-    "version": "349eb107553f"
+    "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "commitDate": "2026-12-19T08:54:59Z",
+    "version": "6634aff3416b"
   },
-  "syncedAt": "2026-12-19T04:33:06.415Z",
+  "syncedAt": "2026-12-20T04:20:34.393Z",
   "skillCount": 39
 }
